@@ -1,0 +1,5 @@
+Sounds of War brings the battle sounds of Battle Cry of Freedom to War of Rights: crackling musket volleys, cannon fire, shell bursts, bullets and shells whizzing past, the drum and fife tunes and the jingle of your kit. Each new sound is set to the loudness of the one it replaces, and flintlocks get their own shot.
+
+It only changes what you hear. Other players hear their own game as normal, and you can join any server.
+
+Install it through the Mod Manager, or put z_SoundsOfWar.pak from the zip in your War of Rights\Assets folder. Uninstall by deleting it. It carries the game's sound bank, so after a War of Rights patch remove it until it's updated (the Mod Manager picks the update up for you).

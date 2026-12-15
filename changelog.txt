@@ -1,0 +1,4 @@
+Sounds of War 1.0.0
+
+- First release in the Mod Manager: the full mod (muskets, flintlocks, artillery, kit jingle, drum and fife tunes).
+- Built for the current War of Rights (Steam build 27362578).
