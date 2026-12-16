@@ -1,4 +1,4 @@
-Sounds of War 1.0.0
+Sounds of War 1.1.0
 
-- First release in the Mod Manager: the full mod (muskets, flintlocks, artillery, kit jingle, drum and fife tunes).
-- Built for the current War of Rights (Steam build 27362578).
+- New: Battle Cry of Freedom's rebel yells and hurrahs now mix in with War of Rights' own cheers, so a cheering line sounds less repetitive. Each is set to the loudness of the game's own yells.
+- Distant crowd cheers are unchanged.
